@@ -1,6 +1,6 @@
 {
   "name": "dsh-web-host-facts",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "DeepSeek Harness plugin: inject host facts (OS, Nix, git signing, gpg keyring) into the model's runtime context.",
   "keywords": [
     "deepseek-harness",
