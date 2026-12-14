@@ -103,7 +103,7 @@ environment variables. Remove the plugin to stop the contribution.
 
 | Requirement | Range |
 | --- | --- |
-| DeepSeek Harness | `>=0.2.1-rc.2 <0.3.0-0` |
+| DeepSeek Harness | `>=0.2.1-rc.2 <0.4.0-0` |
 | Node.js | `^22.19.0 || >=24.0.0` |
 | Operating systems | macOS, Linux, Windows (Nix is reported as not found where it does not exist) |
 
@@ -137,8 +137,8 @@ GitHub secrets.
 
 ```bash
 # 1. bump package.json version and update CHANGELOG.md, then commit on main
-git tag v0.1.0
-git push origin v0.1.0
+git tag v0.1.1
+git push origin v0.1.1
 ```
 
 The workflow skips the publish when that version already exists on npm, so re-running a tag is safe.
