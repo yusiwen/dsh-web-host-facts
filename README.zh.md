@@ -79,7 +79,7 @@ dsh --profile web --dump-config | grep -A2 web-host-facts
 
 | 要求 | 范围 |
 | --- | --- |
-| DeepSeek Harness | `>=0.2.1-rc.2 <0.4.0-0` |
+| DeepSeek Harness | `>=0.2.1-rc.2 <0.5.0-0` |
 | Node.js | `^22.19.0 || >=24.0.0` |
 | 操作系统 | macOS、Linux、Windows（没有 Nix 的平台报告 not found） |
 
@@ -110,8 +110,8 @@ GitHub release。仓库和 GitHub secrets 里都不保存长期 npm token。
 
 ```bash
 # 1. 更新 package.json 版本号和 CHANGELOG.md，在 main 上提交
-git tag v0.1.1
-git push origin v0.1.1
+git tag v0.1.2
+git push origin v0.1.2
 ```
 
 该版本已存在时工作流会跳过发布，因此重推同一 tag 是安全的。
